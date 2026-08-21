@@ -1,0 +1,18 @@
+[server]
+maxUploadSize = 1024
+
+[theme]
+# Primary accent color (Biotech Cyan/Blue) for buttons and sliders
+primaryColor = "#00E5FF"
+
+# Main background color (Deep Dark Blue/Black for sci-fi look)
+backgroundColor = "#0A192F"
+
+# Secondary background for sidebars and input boxes (Slightly lighter)
+secondaryBackgroundColor = "#112240"
+
+# Text color (Clean White/Off-White for readability)
+textColor = "#E6F1FF"
+
+# Font style
+font = "sans serif"
